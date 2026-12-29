@@ -1,0 +1,10 @@
+{
+  "name": "direct-handheld-product-photo",
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "sharp": "0.35.6"
+  }
+}

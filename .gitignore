@@ -1,0 +1,15 @@
+.DS_Store
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+work/
+output/
+*.mp4
+*.wav
+*.zip
+*.psd
+*.png
+*.jpg
+*.webp

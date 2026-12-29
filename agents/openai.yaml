@@ -1,0 +1,6 @@
+interface:
+  display_name: "场景创拍"
+  short_description: "规划产品实景，校准机身与手部关系，保护原稿并完成静态贴屏。"
+  default_prompt: "请用 $direct-handheld-product-photo 为我的产品规划一张读屏清楚的实景图，先核对素材，标出不可改区域。"
+policy:
+  allow_implicit_invocation: true
