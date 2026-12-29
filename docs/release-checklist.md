@@ -82,3 +82,10 @@ python3 scripts/audit_still.py work/first/second > work/first/second-qa.json
 比较 `first/still.png` 与 `second/still.png`。蓝块应只出现在第二版屏内右下方。测试卡的蓝块原始尺寸为 20 × 20 像素，贴屏采样会在边缘产生一圈过渡像素。开孔、遮挡和其余图案应保持不变。独立复核结果看 `second-qa.json`。两版刻意不同，不能用要求逐像素相同的复算检查判定换图成功。
 
 - **能自动分解折叠双平面或 PSD 吗？** 本地脚本处理单平面 PNG。多平面、PSD 图层与人物摄影另行制作。运行需要 Python 3.10+、Pillow、NumPy、SciPy、Node.js 22.12+、npm 和 sharp。版本以仓库依赖清单为准。
+
+## 新手入口和候选包复核
+
+- [ ] 用未登录 GitHub 的窗口从首页下载单项 ZIP，确认大小和摘要与 [下载清单](https://github.com/lwyjames/direct-handheld-product-photo/blob/main/downloads/README.md) 一致，能找到指导书和练习。
+- [ ] 解压后顶层只有 `direct-handheld-product-photo`，下一层直接包含 SKILL.md 和配套文件。排除仓库设置与 downloads 目录，勿重复压入旧包。此包保留源码的显示与调用配置。
+- [ ] 用空白账号分别验证 ChatGPT 和 WorkBuddy，记录平台、版本、账号权限、上传提示、名称、启用状态和实际调用证据。用首页原题先试一次，再在同一对话只改一处，记录用时和偏差。不能仅凭本地加载或相似回答判定通过。
+- [ ] 每次修改指导书、示例或能力后，重新检查题面、资源、依赖和安装包。变更包名并更新首页、校验值及验收状态。仅对已实测的平台说明兼容性。
