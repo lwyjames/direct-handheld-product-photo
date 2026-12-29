@@ -2,7 +2,7 @@
 
 从一张授权照片和一张原生 UX 出发，保留前景、开孔与机框，复算每一版静态成图。也可以只用 [SKILL.md](SKILL.md) 做构图、拍摄建议与验收。
 
-**[工作流指导书](docs/workflow-guide.md)**　从拍摄构图到贴屏，用测试卡完成第一次换图。
+**[工作流指导书](docs/workflow-guide.md)**　先试构图，再用随附的测试卡换一次屏。
 
 ## 第一次尝试
 
@@ -24,4 +24,4 @@ python3 examples/check.py work/first
 
 在 Windows 已启用的 Python 环境中，可将命令里的 `python3` 换成 `python`。要验证修改，请保留首版并换一个新的输出目录。
 
-[更新记录](CHANGELOG.md) · [发行前指导书核查清单](docs/release-checklist.md)
+[更新记录](CHANGELOG.md) · [维护者 · 发行核查与复测示例](docs/release-checklist.md)
